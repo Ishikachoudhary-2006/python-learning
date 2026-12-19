@@ -1,2 +1,6 @@
-print("Hello  im Ishika choudhary !")
-print("My Python setup is ready.")
+num1 = int(input("Enter first number: "))
+num2 = int(input("Enter second number: "))
+
+sum = num1 + num2
+
+print("Addition is:", sum)
